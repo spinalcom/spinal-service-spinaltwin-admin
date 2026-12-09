@@ -19,13 +19,13 @@ export declare class ServiceSpinalTwinApp {
      * @returns {void}
      * @memberof ServiceSpinalTwinApp
      */
-    getSpinalTwinGroup(spinalTwinGroupId: string): any;
+    getSpinalTwinGroup(spinalTwinGroupId: string): string;
     /**
        * @param {string} contextId
        * @returns {void}
        * @memberof ServiceSpinalTwinApp
        */
-    getAllSpinalTwinGroup(): Promise<import("spinal-env-viewer-graph-service/declarations/GraphManagerService").SpinalNodeRef[]>;
+    getAllSpinalTwinGroup(): Promise<import("spinal-env-viewer-graph-service").SpinalNodeRef[]>;
     /**
        * @param {string} spinalTwinGroupId
        * @returns {void}

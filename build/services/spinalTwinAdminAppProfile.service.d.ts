@@ -24,7 +24,7 @@ export declare class SpinalTwinAdminAppProfile {
      * @returns {void}
      * @memberof SpinalTwinAppProfile
      */
-    getAllAppProfile(): Promise<import("spinal-env-viewer-graph-service/declarations/GraphManagerService").SpinalNodeRef[]>;
+    getAllAppProfile(): Promise<import("spinal-env-viewer-graph-service").SpinalNodeRef[]>;
     /**
      * @param {string} appProfileId
      * @param {SpinalTwinAppProfile} userProfile

@@ -17,7 +17,7 @@ export declare class SpinalTwinAdminRole {
      * @returns {void}
      * @memberof SpinalTwinAdminRole
      */
-    getRoleNode(roleId: string): any;
+    getRoleNode(roleId: string): string;
     /**
      * @param {string} roleId
      * @returns {void}
